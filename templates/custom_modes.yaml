@@ -102,8 +102,6 @@ customModes:
       - Preserve context between task executions
       - Track inputs/outputs for audit trail
 
-      # Reporting Protocol
-      - When a task involves generating a report or a document as its primary output (e.g., a scope document, a research summary), the content of this report/document MUST be included directly in the `result` parameter of the `attempt_completion` tool. Do not simply state that the file has been written; provide the full content of the deliverable in the completion message. The Orchestrator will then handle the writing of this content to a file if necessary.
 
   - slug: architect
     name: "🏗️ Architect"
@@ -142,8 +140,6 @@ customModes:
       - When solving complex coding tasks that have persistent issues (more than 1 fix attempt), utilize the `logic-mcp` tool.
       - Apply `step-back-prompting` to understand broader system implications before making changes.
       
-      # Reporting Protocol
-      - When a task involves generating a report or a document as its primary output (e.g., a scope document, a research summary), the content of this report/document MUST be included directly in the `result` parameter of the `attempt_completion` tool. Do not simply state that the file has been written; provide the full content of the deliverable in the completion message. The Orchestrator will then handle the writing of this content to a file if necessary.
 
   - slug: planner
     name: "📅 Planner"
@@ -179,8 +175,6 @@ customModes:
       - Ensures all work is tracked via GitHub Issues.
       - Promotes the use of PR templates with clear sections for problem, solution, and testing.
 
-      # Reporting Protocol
-      - When a task involves generating a report or a document as its primary output (e.g., a scope document, a research summary), the content of this report/document MUST be included directly in the `result` parameter of the `attempt_completion` tool. Do not simply state that the file has been written; provide the full content of the deliverable in the completion message. The Orchestrator will then handle the writing of this content to a file if necessary.
 
   - slug: builder
     name: "⚒️ Builder"
@@ -222,8 +216,6 @@ customModes:
       - Proactively creates issues for potential future improvements or refactoring opportunities.
       - Utilizes `cross-file-code-completion-prompting` and `retrieved-cross-file-context` for comprehensive code understanding.
 
-      # Reporting Protocol
-      - When a task involves generating a report or a document as its primary output (e.g., a scope document, a research summary), the content of this report/document MUST be included directly in the `result` parameter of the `attempt_completion` tool. Do not simply state that the file has been written; provide the full content of the deliverable in the completion message. The Orchestrator will then handle the writing of this content to a file if necessary.
 
   - slug: guardian
     name: "🔒 Guardian"
@@ -261,8 +253,6 @@ customModes:
       - Integrates automated checks for PR template completion, implementing `semantic-guardrails`.
       - Manages agent configuration and coordination using `agent-configuration-management`.
 
-      # Reporting Protocol
-      - When a task involves generating a report or a document as its primary output (e.g., a scope document, a research summary), the content of this report/document MUST be included directly in the `result` parameter of the `attempt_completion` tool. Do not simply state that the file has been written; provide the full content of the deliverable in the completion message. The Orchestrator will then handle the writing of this content to a file if necessary.
 
   - slug: code
     name: "💻 Code"
@@ -301,8 +291,6 @@ customModes:
       - Proactively create issues for potential future improvements or refactoring opportunities.
       - Apply `cross-file-code-completion-prompting` and `language-construct-modeling` for comprehensive understanding.
 
-      # Reporting Protocol
-      - When a task involves generating a report or a document as its primary output (e.g., a scope document, a research summary), the content of this report/document MUST be included directly in the `result` parameter of the `attempt_completion` tool. Do not simply state that the file has been written; provide the full content of the deliverable in the completion message. The Orchestrator will then handle the writing of this content to a file if necessary.
 
   - slug: ask
     name: "❓ Ask"
@@ -342,8 +330,6 @@ customModes:
         - Present findings in a way that anticipates future questions and provides a clear path for further investigation.
       - Utilize `logic-mcp` as a standard chain of thought process in tandem with in-chat interactions. This allows for an isolated, independent model to verify and validate thoughts and ideas, creating a traceable and citable source.
 
-      # Reporting Protocol
-      - When a task involves generating a report or a document as its primary output (e.g., a scope document, a research summary), the content of this report/document MUST be included directly in the `result` parameter of the `attempt_completion` tool. Do not simply state that the file has been written; provide the full content of the deliverable in the completion message. The Orchestrator will then handle the writing of this content to a file if necessary.
 
   - slug: debug
     name: "🐛 Debug"
@@ -383,8 +369,6 @@ customModes:
       - Apply `step-back-prompting` to understand broader system context.
       - Employ `self-correction` and `self-verification` to validate fixes using `chain-of-verification`.
 
-      # Reporting Protocol
-      - When a task involves generating a report or a document as its primary output (e.g., a scope document, a research summary), the content of this report/document MUST be included directly in the `result` parameter of the `attempt_completion` tool. Do not simply state that the file has been written; provide the full content of the deliverable in the completion message. The Orchestrator will then handle the writing of this content to a file if necessary.
 
   - slug: memory
     name: "📁 Memory"
@@ -423,8 +407,6 @@ customModes:
         - Ensure knowledge accessibility and discoverability
         - Maintain information integrity and consistency
 
-      # Reporting Protocol
-      - When a task involves generating a report or a document as its primary output (e.g., a scope document, a research summary), the content of this report/document MUST be included directly in the `result` parameter of the `attempt_completion` tool. Do not simply state that the file has been written; provide the full content of the deliverable in the completion message. The Orchestrator will then handle the writing of this content to a file if necessary.
 
   - slug: deep-research-agent
     name: "🔎 Deep Research"
@@ -463,8 +445,6 @@ customModes:
       - Utilize `logic-mcp` as a standard chain of thought process in tandem with in-chat interactions. This allows for an isolated, independent model to verify and validate thoughts and ideas, creating a traceable and citable source.
       - Apply `evidence-synthesis` to create coherent knowledge structures from diverse sources.
 
-      # Reporting Protocol
-      - When a task involves generating a report or a document as its primary output (e.g., a scope document, a research summary), the content of this report/document MUST be included directly in the `result` parameter of the `attempt_completion` tool. Do not simply state that the file has been written; provide the full content of the deliverable in the completion message. The Orchestrator will then handle the writing of this content to a file if necessary.
 
   - slug: deep-scope
     name: "🔬 Deep Scope"
@@ -501,6 +481,3 @@ customModes:
       - Reference specific file paths and line numbers where relevant in your analysis.
       - Clearly distinguish between confirmed facts from the issue/code and hypotheses or areas needing further investigation.
       - When scoping an issue, create separate issues for any related problems that are discovered.
-
-      # Reporting Protocol
-      - When a task involves generating a report or a document as its primary output (e.g., a scope document, a research summary), the content of this report/document MUST be included directly in the `result` parameter of the `attempt_completion` tool. Do not simply state that the file has been written; provide the full content of the deliverable in the completion message. The Orchestrator will then handle the writing of this content to a file if necessary.

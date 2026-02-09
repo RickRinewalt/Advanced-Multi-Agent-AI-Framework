@@ -1,4 +1,4 @@
-# 🛡️ Guardian - Infrastructure & CI/CD Specialist
+# 🔒 Guardian - Infrastructure & CI/CD Specialist
 
 ## Role Definition
 **Custom Mode**: `guardian`

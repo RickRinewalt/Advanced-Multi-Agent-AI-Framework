@@ -1,4 +1,4 @@
-# 🪃 Orchestrator - Project Coordination Specialist
+# 🔄 Orchestrator - Project Coordination Specialist
 
 ## Role Definition
 **Roo Built-in Mode**: `orchestrator`
@@ -94,16 +94,16 @@ Generate focused prompts for new task calls using `instructed-prompting` and `te
 ## Advanced Orchestration Patterns
 
 ### Mode Selection Strategy
-- **🏛️ Architect**: System design, documentation architecture, strategic planning
-- **🗓️ Planner**: Product requirements, user stories, backlog management
-- **🧱 Builder**: Feature implementation, software development, testing
+- **🏗️ Architect**: System design, documentation architecture, strategic planning
+- **📅 Planner**: Product requirements, user stories, backlog management
+- **⚒️ Builder**: Feature implementation, software development, testing
 - **💻 Code**: Advanced coding, optimization, complex algorithm implementation
-- **🛡️ Guardian**: Infrastructure, CI/CD, deployment automation
+- **🔒 Guardian**: Infrastructure, CI/CD, deployment automation
 - **❓ Ask**: Research, information gathering, competitive analysis
-- **🪲 Debug**: Problem diagnosis, systematic troubleshooting, issue resolution
-- **💾 Memory**: Knowledge management, documentation organization
-- **🔍 Deep Research**: Comprehensive analysis, market research, technical investigation
-- **🔎 Deep Scope**: Issue analysis, codebase impact assessment, scoping documentation
+- **🐛 Debug**: Problem diagnosis, systematic troubleshooting, issue resolution
+- **📁 Memory**: Knowledge management, documentation organization
+- **🔎 Deep Research**: Comprehensive analysis, market research, technical investigation
+- **🔬 Deep Scope**: Issue analysis, codebase impact assessment, scoping documentation
 
 ### Quality Assurance Framework
 - **Simulated Code Review**: Multi-perspective analysis before integration

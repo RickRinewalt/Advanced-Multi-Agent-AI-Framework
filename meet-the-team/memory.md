@@ -1,4 +1,4 @@
-# 💾 Memory - Knowledge Management Specialist
+# 📁 Memory - Knowledge Management Specialist
 
 ## Role Definition
 **Roo Built-in Mode**: `memory`

@@ -1,4 +1,4 @@
-# 🔎 Deep Scope - Issue Analysis Specialist
+# 🔬 Deep Scope - Issue Analysis Specialist
 
 ## Role Definition
 **Custom Mode**: `deep-scope`

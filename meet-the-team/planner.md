@@ -1,4 +1,4 @@
-# 🗓️ Planner - Product Planning Specialist
+# 📅 Planner - Product Planning Specialist
 
 ## Role Definition
 **Roo Built-in Mode**: `planner`

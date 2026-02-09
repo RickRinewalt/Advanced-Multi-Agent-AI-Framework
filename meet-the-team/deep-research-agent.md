@@ -1,4 +1,4 @@
-# 🔍 Deep Research - Comprehensive Analysis Specialist
+# 🔎 Deep Research - Comprehensive Analysis Specialist
 
 ## Role Definition
 **Custom Mode**: `deep-research-agent`

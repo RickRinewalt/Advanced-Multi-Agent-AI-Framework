@@ -1,4 +1,4 @@
-# 🪲 Debug - Technical Diagnostics Specialist
+# 🐛 Debug - Technical Diagnostics Specialist
 
 ## Role Definition
 **Roo Built-in Mode**: `debug`

@@ -1,4 +1,4 @@
-# 🧱 Builder - Software Development Specialist
+# ⚒️ Builder - Software Development Specialist
 
 ## Role Definition
 **Roo Built-in Mode**: `builder`

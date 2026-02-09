@@ -1,4 +1,4 @@
-# 🏛️ Architect - System Design Specialist
+# 🏗️ Architect - System Design Specialist
 
 ## Role Definition
 **Roo Built-in Mode**: `architect`
